@@ -7,27 +7,28 @@
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
     
-        <nav class="navbar">
-            <div class="logo">
-                <p>Sugar rush</p>
-            </div>
+    <nav class="navbar" id="navbar">
+        <div class="logo">
+            <p>Sugar rush</p>
+        </div>
 
-            <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu(this)">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+        <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false" onclick="toggleMenu(this)">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-            <ul class="links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-
+        <ul class="links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a onclick="darkmode()"><i class="fa-regular fa-moon"></i></a></li>
+        </ul>
+    </nav>
 
     <section id="home">
         <h1>Welcome to Sugar Rush</h1>
@@ -176,6 +177,23 @@
                 }
             });
         });
+        
+
+
+
+
+
+        function darkmode() {
+            document.body.classList.toggle("darkmode");
+            // const navbar = document.getElementById("navbar")
+            // navbar.classList.toggle("navbardark")
+
+            // const home = document.getElementById("home")
+            // home.classList.toggle("homedark")
+
+            // const about = document.getElementById("about")
+            // about.classList.toggle("aboutdark")
+        }
     </script>
 </body>
 </html>

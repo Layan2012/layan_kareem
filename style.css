@@ -28,6 +28,7 @@ img{
     top: 0;
     z-index: 10;
     flex-wrap: wrap;
+    /* transition: 0.3s; */
 }
 .logo{
     font-size: 22px;
@@ -324,6 +325,123 @@ img{
     margin-left: 22px;
 }
 
+   body.darkmode #navbar{
+        background-color: rgb(24, 19, 17);
+    }
+    body.darkmode #navbar a, 
+    body.darkmode #navbar p{
+        color: rgb(151, 140, 137);
+    }
+    
+    body.darkmode #navbar a:hover{
+        color: rgb(218, 217, 216);
+    }
+    body.darkmode #navbar ul{
+        background-color: rgb(24, 19, 17);
+    } 
+
+    body.darkmode #home{
+       background-image: url("coffeebg.jpg");
+    }
+
+    body.darkmode #home h1,
+    body.darkmode #home p{
+        color: rgb(180, 169, 165);
+    }
+
+    body.darkmode #home a{
+        background-color: rgb(24, 19, 17);
+        color: #c9bfb4;
+    }
+
+    body.darkmode #home a:hover{
+        background-color: #000000;
+    }
+
+    body.darkmode #about {
+        background-color: #b6ab9b;
+    }
+
+    body.darkmode #about h3{
+        color: #524842;
+    }
+    
+    body.darkmode #about .about-text{
+        border-top: 4px solid #332a23;
+    }
+
+    body.darkmode #menu{
+        background-color: #b6ab9b;
+    }
+
+    body.darkmode .card{
+        background-color: #7f766c;
+    }
+
+    body.darkmode #menu span{
+        color: #433b37;
+    }
+
+    body.darkmode #menu h4{
+        color: #37312d;
+    }
+
+    body.darkmode #menu button{
+        background-color: #37312d;
+        color: #c9bfb4;
+    }
+
+    body.darkmode #menu button:hover{
+        background-color: #0e0c0b;
+    }
+    
+    body.darkmode #contact{
+        background-color: #b6ab9b;
+    }
+
+    body.darkmode #contact .contact{
+        border-top: 4px solid #332a23;
+    }
+
+    body.darkmode #contact .contactheading p{
+        color: #524842;
+    }
+
+    body.darkmode #contact a{
+        color: #c9bfb4;
+    }
+
+    body.darkmode #contact button{
+        background-color: rgb(24, 19, 17);
+    }
+
+    body.darkmode #contact button:hover{
+        background-color: #000000;
+    }
+
+    body.darkmode #footer{
+        background-color: rgb(24, 19, 17);      
+    }
+
+    body.darkmode #footer h4{
+        color: rgb(191, 181, 167);
+    }
+
+    body.darkmode #footer li,
+    body.darkmode #footer i,
+    body.darkmode #footer a,
+    body.darkmode #footer p{
+        color: #8e8577;
+    }
+    
+    body.darkmode #footer a:hover{
+        color: rgb(214, 208, 201);
+    }
+
+     .darkmode{
+        background-color: #b6ab9b;
+    }
+
 
 @media (min-width: 601px) {
     #home {
@@ -381,6 +499,123 @@ img{
     #footer > div{
         flex: 1 1 40%;
     }
+
+       body.darkmode #navbar{
+        background-color: rgb(24, 19, 17);
+    }
+    body.darkmode #navbar a, 
+    body.darkmode #navbar p{
+        color: rgb(151, 140, 137);
+    }
+    
+    body.darkmode #navbar a:hover{
+        color: rgb(218, 217, 216);
+    }
+    body.darkmode #navbar ul{
+        background-color: rgb(24, 19, 17);
+    } 
+
+    body.darkmode #home{
+       background-image: url("coffeebg.jpg");
+    }
+
+    body.darkmode #home h1,
+    body.darkmode #home p{
+        color: rgb(180, 169, 165);
+    }
+
+    body.darkmode #home a{
+        background-color: rgb(24, 19, 17);
+        color: #c9bfb4;
+    }
+
+    body.darkmode #home a:hover{
+        background-color: #000000;
+    }
+
+    body.darkmode #about {
+        background-color: #b6ab9b;
+    }
+
+    body.darkmode #about h3{
+        color: #524842;
+    }
+    
+    body.darkmode #about .about-text{
+        border-top: 4px solid #332a23;
+    }
+
+    body.darkmode #menu{
+        background-color: #b6ab9b;
+    }
+
+    body.darkmode .card{
+        background-color: #7f766c;
+    }
+
+    body.darkmode #menu span{
+        color: #433b37;
+    }
+
+    body.darkmode #menu h4{
+        color: #37312d;
+    }
+
+    body.darkmode #menu button{
+        background-color: #37312d;
+        color: #c9bfb4;
+    }
+
+    body.darkmode #menu button:hover{
+        background-color: #0e0c0b;
+    }
+    
+    body.darkmode #contact{
+        background-color: #b6ab9b;
+    }
+
+    body.darkmode #contact .contact{
+        border-top: 4px solid #332a23;
+    }
+
+    body.darkmode #contact .contactheading p{
+        color: #524842;
+    }
+
+    body.darkmode #contact a{
+        color: #c9bfb4;
+    }
+
+    body.darkmode #contact button{
+        background-color: rgb(24, 19, 17);
+    }
+
+    body.darkmode #contact button:hover{
+        background-color: #000000;
+    }
+
+    body.darkmode #footer{
+        background-color: rgb(24, 19, 17);      
+    }
+
+    body.darkmode #footer h4{
+        color: rgb(191, 181, 167);
+    }
+
+    body.darkmode #footer li,
+    body.darkmode #footer i,
+    body.darkmode #footer a,
+    body.darkmode #footer p{
+        color: #8e8577;
+    }
+    
+    body.darkmode #footer a:hover{
+        color: rgb(214, 208, 201);
+    }
+
+     /* .darkmode{
+        background-color: #b6ab9b;
+    } */
 }
 
 
@@ -422,13 +657,15 @@ img{
         flex-direction: row;
         justify-content: space-evenly;
         text-align: left;
-        /* padding-left: 300px; */
+        /* padding-right: 500px; */
+        /* padding: 50px 200px 100px; */
     }
     #about .about-text{
         border-left: 4px solid #7A5C44;
         border-top: none;
         padding-left: 20px;
         padding-top: 0;
+
     }
     #about h1{
         font-size: 35px;
@@ -436,6 +673,7 @@ img{
     #about img{
         width: 300px;
         max-width: none;
+        margin-left: 200px;
     }
 
     .menu h3{
@@ -471,5 +709,146 @@ img{
     }
     #footer > div{
         flex: none;
+    }
+
+    /* .navbardark{
+        background-color:rgb(41, 32, 27);
+    }
+    .navbardark a , .navbardark p{
+        color: rgb(159, 133, 125);
+    }
+    .navbardark ul{
+        background-color:rgb(41, 32, 27);
+    } 
+     
+    .homedark{
+        /* background-image: url("coffeebg.jpg"); */
+        /* color: black;
+    }
+
+    .aboutdark{
+        color: #1e1b18;
+        background-color: #b6ab9b;
+    } */ 
+
+    /* When the body has .dark-mode, target your sections easily */
+   
+    /* .darkmode{
+        background-color: #b6ab9b;
+    } */
+
+    body.darkmode #navbar{
+        background-color: rgb(24, 19, 17);
+    }
+    body.darkmode #navbar a, 
+    body.darkmode #navbar p{
+        color: rgb(151, 140, 137);
+    }
+    
+    body.darkmode #navbar a:hover{
+        color: rgb(218, 217, 216);
+    }
+    body.darkmode #navbar ul{
+        background-color: rgb(24, 19, 17);
+    } 
+
+    body.darkmode #home{
+       background-image: url("coffeebg.jpg");
+    }
+
+    body.darkmode #home h1,
+    body.darkmode #home p{
+        color: rgb(180, 169, 165);
+    }
+
+    body.darkmode #home a{
+        background-color: rgb(24, 19, 17);
+        color: #c9bfb4;
+    }
+
+    body.darkmode #home a:hover{
+        background-color: #000000;
+    }
+
+    body.darkmode #about {
+        background-color: #b6ab9b;
+    }
+
+    body.darkmode #about h3{
+        color: #524842;
+    }
+    
+    body.darkmode #about .about-text{
+        border-left: 4px solid #332a23;
+        border-top: none;
+    }
+
+    body.darkmode #menu{
+        background-color: #b6ab9b;
+    }
+
+    body.darkmode .card{
+        background-color: #7f766c;
+    }
+
+    body.darkmode #menu span{
+        color: #433b37;
+    }
+
+    body.darkmode #menu h4{
+        color: #37312d;
+    }
+
+    body.darkmode #menu button{
+        background-color: #37312d;
+        color: #c9bfb4;
+    }
+
+    body.darkmode #menu button:hover{
+        background-color: #0e0c0b;
+    }
+    
+    body.darkmode #contact{
+        background-color: #b6ab9b;
+    }
+
+    body.darkmode #contact .contact{
+        border-left: 4px solid #332a23;
+        border-top: none;
+    }
+
+    body.darkmode #contact .contactheading p{
+        color: #524842;
+    }
+
+    body.darkmode #contact a{
+        color: #c9bfb4;
+    }
+
+    body.darkmode #contact button{
+        background-color: rgb(24, 19, 17);
+    }
+
+    body.darkmode #contact button:hover{
+        background-color: #000000;
+    }
+
+    body.darkmode #footer{
+        background-color: rgb(24, 19, 17);      
+    }
+
+    body.darkmode #footer h4{
+        color: rgb(191, 181, 167);
+    }
+
+    body.darkmode #footer li,
+    body.darkmode #footer i,
+    body.darkmode #footer a,
+    body.darkmode #footer p{
+        color: #8e8577;
+    }
+    
+    body.darkmode #footer a:hover{
+        color: rgb(214, 208, 201);
     }
 }
